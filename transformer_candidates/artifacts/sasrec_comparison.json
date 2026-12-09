@@ -1,0 +1,152 @@
+{
+  "format": 1,
+  "dataset_sha256": "fddc5b2215bfff49bcfa21e464441f1fc6dc30f8f4afe41d3f23bf3fc45f3542",
+  "rectools_version": "0.17.0",
+  "torch_version": "2.6.0+cu124",
+  "seed": 42,
+  "device": "NVIDIA A40",
+  "train_rows": 5051815,
+  "cutoff": "2021-08-16",
+  "reports": [
+    {
+      "epochs": 3,
+      "steps": 6675,
+      "minutes": 2.923571031199147,
+      "losses": [
+        0.06780333071947098,
+        0.04705062508583069,
+        0.04547838121652603
+      ],
+      "initial_sha256": "6411446c269bf5b83ad9d55c654d785fc2d1a053f55fc8636c6d6e61e03c19ac",
+      "features": "ID",
+      "loss": "BCE",
+      "users": 110076,
+      "targets": 298878,
+      "catalog": 15137,
+      "catalog_sha256": "67d9af8e254de703815270b13d0113c4b9c75f0c566b00557e9ca4d849de0346",
+      "recall": 0.2107681330786884,
+      "hit": 0.34777789890621025,
+      "map": 0.1003518558728157,
+      "unique_offered": 870,
+      "top5": [
+        "Kristalny",
+        "The Happiness Clinic",
+        "Devyataev",
+        "The Secrets of Family Life",
+        "The great-grandmother of easy behavior"
+      ],
+      "history": [
+        "The Scam"
+      ]
+    },
+    {
+      "epochs": 3,
+      "steps": 6675,
+      "minutes": 2.1429604004137217,
+      "losses": [
+        6.972029209136963,
+        6.598917484283447,
+        6.513427257537842
+      ],
+      "initial_sha256": "6411446c269bf5b83ad9d55c654d785fc2d1a053f55fc8636c6d6e61e03c19ac",
+      "features": "ID",
+      "loss": "softmax",
+      "users": 110076,
+      "targets": 298878,
+      "catalog": 15137,
+      "catalog_sha256": "67d9af8e254de703815270b13d0113c4b9c75f0c566b00557e9ca4d849de0346",
+      "recall": 0.21590846823515897,
+      "hit": 0.35506377411969914,
+      "map": 0.10457777468401479,
+      "unique_offered": 1577,
+      "top5": [
+        "The Happiness Clinic",
+        "Kristalny",
+        "The Secrets of Family Life",
+        "Devyataev",
+        "The Wrath of Man"
+      ],
+      "history": [
+        "The Scam"
+      ]
+    },
+    {
+      "epochs": 3,
+      "steps": 6675,
+      "minutes": 3.0028572249847154,
+      "losses": [
+        0.0630577802658081,
+        0.04603685066103935,
+        0.044783517718315125
+      ],
+      "initial_sha256": "be23d9286d96c58e9fd60bb02c84fa11c6292d7f1056527357a8e8821585f472",
+      "features": "ID + жанры",
+      "loss": "BCE",
+      "users": 110076,
+      "targets": 298878,
+      "catalog": 15137,
+      "catalog_sha256": "67d9af8e254de703815270b13d0113c4b9c75f0c566b00557e9ca4d849de0346",
+      "recall": 0.21103039122422346,
+      "hit": 0.348304807587485,
+      "map": 0.10010462654893659,
+      "unique_offered": 1130,
+      "top5": [
+        "Kristalny",
+        "The Happiness Clinic",
+        "The Secrets of Family Life",
+        "Devyataev",
+        "The Wrath of Man"
+      ],
+      "history": [
+        "The Scam"
+      ],
+      "decomposition": {
+        "item_id": 10440,
+        "title": "Kristalny",
+        "genres": "thrillers, detectives",
+        "id_score": 3.6029715538024902,
+        "genre_score": -0.3600449562072754,
+        "total": 3.242927074432373
+      }
+    },
+    {
+      "epochs": 3,
+      "steps": 6675,
+      "minutes": 2.221609663311392,
+      "losses": [
+        6.860780239105225,
+        6.554311752319336,
+        6.490704536437988
+      ],
+      "initial_sha256": "be23d9286d96c58e9fd60bb02c84fa11c6292d7f1056527357a8e8821585f472",
+      "features": "ID + жанры",
+      "loss": "softmax",
+      "users": 110076,
+      "targets": 298878,
+      "catalog": 15137,
+      "catalog_sha256": "67d9af8e254de703815270b13d0113c4b9c75f0c566b00557e9ca4d849de0346",
+      "recall": 0.21793205037549906,
+      "hit": 0.35785275627748103,
+      "map": 0.10505425350010557,
+      "unique_offered": 1693,
+      "top5": [
+        "The Happiness Clinic",
+        "Kristalny",
+        "The Secrets of Family Life",
+        "Devyataev",
+        "The Wrath of Man"
+      ],
+      "history": [
+        "The Scam"
+      ],
+      "decomposition": {
+        "item_id": 15297,
+        "title": "The Happiness Clinic",
+        "genres": "drama, melodrama",
+        "id_score": 5.451473236083984,
+        "genre_score": 0.016331151127815247,
+        "total": 5.467803955078125
+      }
+    }
+  ]
+}

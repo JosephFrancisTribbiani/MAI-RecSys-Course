@@ -7,6 +7,8 @@
 - `seminar_2/` — семинар: ноутбук-шаблон `seminar_2_metrics.ipynb`, ноутбук с решениями `seminar_2_solutions.ipynb` и методичка `README.md`
 - `seminar_3/` — семинар: ноутбук-шаблон `seminar_3.ipynb`, ноутбук с решениями `seminar_3_solutions.ipynb`
 
+- [Последовательные рекомендации](transformer_candidates/README.md) — лекция и семинар по SASRec
+
 ## Установка зависимостей
 
 Зависимости управляются через [uv](https://docs.astral.sh/uv/). Нужен Python 3.9+ — при отсутствии uv скачает подходящий интерпретатор сам.
