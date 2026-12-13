@@ -4,8 +4,10 @@
 
 - `lecture_2/` — лекция «Метрики оценки качества рекомендательных систем»
 - `lecture_3/` — лекция «Коллаборативная фильтрация: ALS и EASE»
+- `lecture_6/` — лекция «Ранжирование и обзор трендов»: двухэтапная архитектура, RankNet → LambdaRank → LambdaMart, тренды 2025–2026; там же ДЗ курса `homework_6_ranker.ipynb` (Colab)
 - `seminar_2/` — семинар: ноутбук-шаблон `seminar_2_metrics.ipynb`, ноутбук с решениями `seminar_2_solutions.ipynb` и методичка `README.md`
 - `seminar_3/` — семинар: ноутбук-шаблон `seminar_3.ipynb`, ноутбук с решениями `seminar_3_solutions.ipynb`
+- `seminar_6/` — семинар «Реранжирование с помощью GBDT»: исполненный ноутбук-демо `seminar_6_ranking.ipynb`, HTML-версия `seminar_6_ranking.html`, методичка `README.md`
 
 - [Последовательные рекомендации](transformer_candidates/README.md) — лекция и семинар по SASRec
 
